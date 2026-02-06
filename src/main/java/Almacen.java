@@ -1,3 +1,5 @@
+import lombok.*;
+@Data
 public class Almacen {
     private String nombre;
     private int prodsDisponibles=0;
